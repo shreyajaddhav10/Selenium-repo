@@ -1,1 +1,3 @@
 This is my first test case
+Git pulling the data Remote to my local repository
+commiting the changes to server and pulling to loacal
